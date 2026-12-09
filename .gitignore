@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+# El modelo se regenera ejecutando notebooks/02_models.ipynb
+models/
