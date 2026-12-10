@@ -1,0 +1,6 @@
+,AUC CV interna (best_score_),AUC CV anidada,Mejores hiperparámetros
+Regresión logística,0.9280518898947083,0.9263058116897321,"{'C': 1, 'l1_ratio': 0.5}"
+KNN,0.9323246641945829,0.9276604602530529,"{'n_neighbors': 75, 'p': 1, 'weights': 'distance'}"
+SVM (RBF),0.9253190370805549,0.9227410229036245,"{'C': 10, 'gamma': 0.01}"
+Random Forest,0.9324410949885206,0.9309189408737736,"{'max_depth': 5, 'max_features': 'sqrt', 'min_samples_leaf': 5}"
+HistGradientBoosting,0.9329861255877516,0.92793543570418,"{'l2_regularization': 1, 'learning_rate': 0.03, 'max_depth': 3, 'max_iter': 100}"
