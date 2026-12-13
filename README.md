@@ -1,5 +1,7 @@
 # Cas Kaggle APC 2026: predicción de enfermedad cardíaca
 
+**Autores: Adrián Valverde (1707952) y Izan Caballer (1710282)**
+
 **Pregunta:** con los datos de una visita cardiológica rutinaria (edad, sexo, tipo de dolor torácico, presión arterial, colesterol, glucosa, ECG y prueba de esfuerzo), **¿podemos predecir si un paciente tiene una enfermedad cardíaca?**
 
 * **Base de datos:** [Heart Failure Prediction Dataset (fedesoriano, Kaggle)](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction). Tiene 918 pacientes y 11 atributos, y combina cinco bases de datos clásicas de UCI (Cleveland, Hungría, Suiza, Long Beach VA y Statlog).
